@@ -32,3 +32,5 @@ docs/_build
 .coverage.*
 coverage.xml
 htmlcov
+config.bat
+node_modules

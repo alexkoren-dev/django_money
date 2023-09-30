@@ -1,3 +1,4 @@
+import utils.session
 __version__ = "3.3.0"
 
 try:
